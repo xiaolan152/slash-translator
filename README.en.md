@@ -25,15 +25,21 @@ When typing `/` in Google Antigravity, command descriptions come from installed 
 
 ## Installation
 
-### Option 1: AGY Market (Recommended)
+### Option 1: Install via Antigravity Chat
+
+No manual downloads or terminal commands needed—simply paste this message into any Antigravity chat:
+
+> Please install the Antigravity plugin `slash-translator` for me: download the latest prebuilt archive from `https://github.com/xiaolan152/slash-translator/releases/latest/download/slash-translator.tar.gz`, verify its SHA-256 against `slash-translator.tar.gz.sha256`, and extract it into `~/.gemini/config/plugins/slash-translator/` (with `plugin.json` at the root; do not edit `config.json`). When done, give me the `[Slash Command Translator](customization://slash-translator)` management link.
+
+### Option 2: AGY Market (Recommended)
 Search for **`slash-translator`** in AGY Market, or click **Add URL** and paste this repository's GitHub URL.
 
-### Option 2: Prebuilt GitHub Release Tarball
+### Option 3: Prebuilt GitHub Release Tarball
 1. Download `slash-translator.tar.gz` from the **Releases** page.
 2. Extract it into `~/.gemini/config/plugins/slash-translator/` (with `plugin.json` at the root).
 3. Antigravity loads the plugin automatically—no `npm install` or restart required.
 
-### Option 3: Build from Source (Developers)
+### Option 4: Build from Source (Developers)
 Requires Node.js `>= 22.0.0`.
 
 ```bash

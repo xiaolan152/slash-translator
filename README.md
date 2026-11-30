@@ -25,16 +25,22 @@
 
 ## 安装方式
 
-### 方式一：通过 AGY Market 一键安装（推荐）
+### 方式一：Antigravity 对话安装
+
+无需手动下载或敲命令，直接在 Antigravity 对话框中把下面这句话发给 AI 即可自动完成安装与校验：
+
+> 请帮我安装 Antigravity 插件 `slash-translator`：从 `https://github.com/xiaolan152/slash-translator/releases/latest/download/slash-translator.tar.gz` 下载最新预构建包（并对照同目录下的 `slash-translator.tar.gz.sha256` 校验 SHA-256），解压到 `~/.gemini/config/plugins/slash-translator/`（确保 `plugin.json` 直接位于该目录根下，不要修改 `config.json`）。安装完成后给我一个 `[命令提示翻译](customization://slash-translator)` 管理链接。
+
+### 方式二：通过 AGY Market 一键安装（推荐）
 1. 在 AGY Market 市场搜索 **「命令提示翻译」** 或 **`slash-translator`** 直接安装；
 2. 或点击 AGY Market 顶栏 **「链接添加」**，粘贴本仓库的 GitHub 链接即可预检并安装。
 
-### 方式二：手动下载 GitHub Release 压缩包安装
+### 方式三：手动下载 GitHub Release 压缩包安装
 1. 前往本仓库 **Releases** 页面下载 `slash-translator.tar.gz`；
 2. 解压至全局插件目录 `~/.gemini/config/plugins/slash-translator/`（确保 `plugin.json` 直接位于该目录根下）；
 3. Antigravity 会自动发现并加载插件，无需重启或 `npm install`。
 
-### 方式三：从源码构建部署（开发者）
+### 方式四：从源码构建部署（开发者）
 > 环境要求：Node.js `>= 22.0.0`
 
 ```bash
