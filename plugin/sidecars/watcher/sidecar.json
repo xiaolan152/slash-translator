@@ -1,0 +1,8 @@
+{
+  "command": "node",
+  "args": ["main.mjs"],
+  "restart_policy": "always",
+  "display_name": "Slash Translator Watcher",
+  "description": "Background directory watcher that automatically translates newly installed or updated Antigravity slash command descriptions.",
+  "has_web_ui": false
+}

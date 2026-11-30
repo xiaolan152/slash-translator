@@ -1,0 +1,10 @@
+# Fork https://github.com/azwosile/agy-market-catalog
+# Copy docs/xiaolan152__slash-translator.yml to: data/plugins/xiaolan152__slash-translator.yml
+
+url: https://github.com/xiaolan152/slash-translator
+pluginRoot: .
+category: ui-themes
+releaseAsset: slash-translator.tar.gz
+description:
+  zh: 自动将 Antigravity 中 / 斜杠命令（插件技能、全局技能、工作区技能与内置技能）的用途提示统一翻译为多语言，支持面板置顶瞬切、菜单精简短标签、智能总结、无损备份与一键还原。
+  en: Automatically translates Antigravity / slash command descriptions across plugins, skills, workflows, and built-in skills into multiple languages with a top-bar switcher, compact/summary modes, and byte-exact rollback.

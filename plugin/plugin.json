@@ -1,0 +1,18 @@
+{
+  "name": "slash-translator",
+  "displayName": "命令提示翻译",
+  "version": "0.1.0",
+  "description": "自动将 Antigravity 中 / 斜杠命令（插件技能、全局技能、工作区技能与内置技能）的提示文案统一翻译为多语言，支持面板置顶瞬切、后台自动同步、无损备份与一键还原。",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "xiaolan152",
+    "url": "https://github.com/xiaolan152"
+  },
+  "homepage": "https://github.com/xiaolan152/slash-translator",
+  "repository": "https://github.com/xiaolan152/slash-translator",
+  "suggestedPrompts": [
+    "打开命令提示翻译面板，切换目标语言并统一翻译所有 / 命令提示",
+    "扫描当前未翻译的插件命令，用高质量中文精翻并安全写回",
+    "将所有已翻译的命令提示一键还原为原始文案"
+  ]
+}

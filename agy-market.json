@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "pluginRoot": ".",
+  "categories": ["ui-themes", "productivity"],
+  "tags": ["i18n", "translate", "slash-commands", "localization", "mcp-app"],
+  "minAntigravityVersion": "2.0.0",
+  "platforms": ["win32", "darwin", "linux"],
+  "releaseAsset": "slash-translator.tar.gz",
+  "preservePaths": []
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "st": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/dist/server.mjs"]
+    }
+  }
+}
